@@ -1,8 +1,4 @@
--- Hello, the purpose of this project will be to analyze the readmissions from ________, 
--- analyze reasons/codes provided to get context for why patients wer readmitted within 30 days, and then to provide a solution for this issue. This idea was chosen because in my reasearch for a project
--- related to healthcare, I want to show that I can not only do the code, but also assist with business functionality, especially when it comes to penalties related to readmission.
-
--- Beginning with creating database which will be used for my analysis, and where I will load in csv files procured from data source (Sources listed/credited in 'Raw Data' File.
+-- Beginning with creating database which will be used for my analysis, and where I will load in csv files procured from data source (Sources listed/credited in 'Raw Data Source' File).
 
 CREATE DATABASE hospital_readmissions;
 USE hospital_readmissions;
