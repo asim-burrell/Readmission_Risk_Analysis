@@ -1,4 +1,4 @@
-# Readmission_Risk_Analysis
+# Readmission Risk Analysis
 
 ## Objective:  
 When patients are readmitted to hospitals within 30 days, not can this raise concerns for quality of care, but hospitals will also face steep financial penalties. In this project, I aim to review public patient data from 130 U.S. Hospitals over the span of 10 years, and identify risk factors that contribute unplanned readmissions.
